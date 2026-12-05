@@ -257,13 +257,16 @@ def render_svg(frames: list[bytes], theme_name: str) -> str:
     # Legend, matching the HTML board: Newborn -> Veteran.
     swatch = 11
     legend_gap = 4
-    legend_text_w = 118
-    legend_x = width - pad - legend_text_w
+    newborn_w = 58
+    veteran_w = 50
+    swatches_w = len(colors[1:]) * swatch + (len(colors[1:]) - 1) * legend_gap
+    legend_w = newborn_w + 6 + swatches_w + 6 + veteran_w
+    legend_x = width - pad - legend_w
     out.append(
         f'<text x="{legend_x}" y="{legend_y + 9}" font-family="{font}" font-size="11" '
         f'fill="{theme["muted"]}">Newborn</text>'
     )
-    x = legend_x + 52
+    x = legend_x + newborn_w + 6
     for color in colors[1:]:
         out.append(
             f'<rect x="{x}" y="{legend_y}" width="{swatch}" height="{swatch}" rx="2" fill="{color}"/>'
