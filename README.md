@@ -9,7 +9,7 @@ I build personal developer infrastructure: self-hosted services, download toolin
 
 ### Flagship projects
 
-- **[SimpleArch](https://simplearch.live)** ([repo](https://github.com/snowfox-rubait/simplearch)) — build a custom Arch Linux install script in the browser: pick packages, desktop, and options, get a ready-to-run installer.
+- **[SimpleArch](https://simplearch.live)** ([repo](https://github.com/snowfox-rubait/simplearch)) — turn a bare Arch install into a daily-driver desktop: guided archinstall walkthrough plus an à-la-carte post-install selector (GPU drivers, desktop, packages, services), get one generated setup script.
 - **[JADMan](https://github.com/snowfox-rubait/jadman)** — a Rust download manager (IDM replacement) with segmented, resumable downloads.
 - **[task-idea](https://github.com/snowfox-rubait/task-idea)** — keyboard-centric task/idea capture for Omarchy/Hyprland, backed by Taskwarrior: capture in a couple of keystrokes without breaking focus.
 - **[Cookie Master](https://github.com/snowfox-rubait/cookie-master)** — capture browser cookies without plaintext: the extension encrypts them with [age](https://age-encryption.org/) inside the browser, a Rust CLI stores only ciphertext and decrypts on demand in memory for `yt-dlp`/`gallery-dl`/`curl`. Siblings: [cookie-master-bot](https://github.com/snowfox-rubait/cookie-master-bot) (encrypted bundles for headless bots) and [yt-dlp-cookie-master](https://github.com/snowfox-rubait/yt-dlp-cookie-master) (yt-dlp plugin, no plaintext `cookies.txt`).
